@@ -1,2 +1,9 @@
-# Test backslash handling
-test: "a\nb"
+# Test bare URL comments
+sass:
+  sass_dir: _sass
+  style: compressed # https://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+archives:
+  - https://github.com/jekyll/jekyll-archives
+compress_html:
+  clippings: all
+  comments: ["<!-- ", " -->"]
