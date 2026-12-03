@@ -1,63 +1,10 @@
-# Welcome to Jekyll!
-# This config file is meant for settings that affect your entire site.
-# Test line 001 for measuring maximum content size allowed.
-# Test line 002 for measuring maximum content size allowed.
-# Test line 003 for measuring maximum content size allowed.
-# Test line 004 for measuring maximum content size allowed.
-# Test line 005 for measuring maximum content size allowed.
-# Test line 006 for measuring maximum content size allowed.
-# Test line 007 for measuring maximum content size allowed.
-# Test line 008 for measuring maximum content size allowed.
-# Test line 009 for measuring maximum content size allowed.
-# Test line 010 for measuring maximum content size allowed.
-# Test line 011 for measuring maximum content size allowed.
-# Test line 012 for measuring maximum content size allowed.
-# Test line 013 for measuring maximum content size allowed.
-# Test line 014 for measuring maximum content size allowed.
-# Test line 015 for measuring maximum content size allowed.
-# Test line 016 for measuring maximum content size allowed.
-# Test line 017 for measuring maximum content size allowed.
-# Test line 018 for measuring maximum content size allowed.
-# Test line 019 for measuring maximum content size allowed.
-# Test line 020 for measuring maximum content size allowed.
-# Test line 021 for measuring maximum content size allowed.
-# Test line 022 for measuring maximum content size allowed.
-# Test line 023 for measuring maximum content size allowed.
-# Test line 024 for measuring maximum content size allowed.
-# Test line 025 for measuring maximum content size allowed.
-# Test line 026 for measuring maximum content size allowed.
-# Test line 027 for measuring maximum content size allowed.
-# Test line 028 for measuring maximum content size allowed.
-# Test line 029 for measuring maximum content size allowed.
-# Test line 030 for measuring maximum content size allowed.
-# Test line 031 for measuring maximum content size allowed.
-# Test line 032 for measuring maximum content size allowed.
-# Test line 033 for measuring maximum content size allowed.
-# Test line 034 for measuring maximum content size allowed.
-# Test line 035 for measuring maximum content size allowed.
-# Test line 036 for measuring maximum content size allowed.
-# Test line 037 for measuring maximum content size allowed.
-# Test line 038 for measuring maximum content size allowed.
-# Test line 039 for measuring maximum content size allowed.
-# Test line 040 for measuring maximum content size allowed.
-# Test line 041 for measuring maximum content size allowed.
-# Test line 042 for measuring maximum content size allowed.
-# Test line 043 for measuring maximum content size allowed.
-# Test line 044 for measuring maximum content size allowed.
-# Test line 045 for measuring maximum content size allowed.
-# Test line 046 for measuring maximum content size allowed.
-# Test line 047 for measuring maximum content size allowed.
-# Test line 048 for measuring maximum content size allowed.
-# Test line 049 for measuring maximum content size allowed.
-# Test line 050 for measuring maximum content size allowed.
-# Test line 051 for measuring maximum content size allowed.
-# Test line 052 for measuring maximum content size allowed.
-# Test line 053 for measuring maximum content size allowed.
-# Test line 054 for measuring maximum content size allowed.
-# Test line 055 for measuring maximum content size allowed.
-# Test line 056 for measuring maximum content size allowed.
-# Test line 057 for measuring maximum content size allowed.
-# Test line 058 for measuring maximum content size allowed.
-# Test line 059 for measuring maximum content size allowed.
-# Test line 060 for measuring maximum content size allowed.
-title                    : "Junteng Liu"
+# Test
+author:
+  avatar           : "profile.png"
+  name             : "Junteng Liu"
+  pronouns         : # example: "she/her"  
+  bio              : "First-year PhD candidate at HKUST NLP Group. Research focuses on natural language processing and machine learning."
+  location         : 
+  employer         : "Hong Kong University of Science and Technology"
+  uri              : # URL
+  email            : "jliugi@connect.ust.hk" 
