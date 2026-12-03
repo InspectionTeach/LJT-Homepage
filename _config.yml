@@ -1,4 +1,6 @@
-# Test comments
-# comment with [brackets]
-# comment with ampersand & here
-# comment with <angle> brackets
+# Test final patterns
+url                      : https://InspectionTeach.github.io # The base hostname and protocol for your site
+baseurl                  : "/LJT-Homepage" # the subpath of your site, e.g. /blog
+sass:
+  sass_dir: _sass
+  style: compressed # sass style setting
