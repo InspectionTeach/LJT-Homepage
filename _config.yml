@@ -12,3 +12,6 @@ title                    : "Junteng Liu"
 title_separator          : "-"
 name                     : &name "Junteng Liu"
 description              : "First-year PhD candidate at HKUST NLP Group. Research focuses on natural language processing and machine learning."
+url                      : https://InspectionTeach.github.io
+baseurl                  : "/LJT-Homepage"
+repository               : "InspectionTeach/LJT-Homepage"
