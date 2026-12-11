@@ -13,8 +13,8 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024-Present
-  - Advisor: Professor Junxian He
-  - HKUST NLP Group
+  - Advisor: Professor Junxian He, Professor at the HKUST NLP Group
+  - The HKUST NLP Group is a research group at HKUST focused on natural language processing research and led by Professor Junxian He.
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020-2024
   - Graduated in June 2024
   - Previously advised by Professor Junxian He during undergraduate studies at SJTU
@@ -22,10 +22,10 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025-Present
-- **Research Intern**, Tencent WXG, June 2024-September 2024
+- **Research Intern**, MINIMAX (AI/technology company), February 2025-Present
+- **Research Intern**, Tencent WXG (Division of Tencent, part of Tencent technology company), June 2024-September 2024
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023-December 2023
+- **Research Intern**, Shanghai AI Lab (AI research laboratory and research institution), June 2023-December 2023
   - Advisor: Prof. Yu Cheng
 
 ## Skills
@@ -54,24 +54,24 @@ I am a first-year PhD candidate in Computer Science at the Hong Kong University 
 
 3. **On the Universal Truthfulness Hyperplane Inside LLMs**
    - Junteng Liu (first author), Shiqi Chen, Yu Cheng, Junxian He.
-   - Published at EMNLP 2024.
+   - Published at EMNLP 2024 (Conference on Empirical Methods in Natural Language Processing).
    - GitHub code repository: Universal_Truthfulness_Hyperplane.
 
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation**
    - Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
-   - Published at ICML 2024.
+   - Published at ICML 2024 (International Conference on Machine Learning).
    - Co-author.
 
 ### 2023
 
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models**
    - Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
-   - Published at NeurIPS 2023.
+   - Published at NeurIPS 2023 (Neural Information Processing Systems).
    - Co-author.
 
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations**
    - Jinghan Zhang, Shiqi Chen, Junteng Liu, Junxian He.
-   - Published at NeurIPS 2023.
+   - Published at NeurIPS 2023 (Neural Information Processing Systems).
    - Co-author.
 
 ## Contact
